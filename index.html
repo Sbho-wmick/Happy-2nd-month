@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ভালোবাসার শুভ ২মাস সোনাই 🌸</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-bg: #FAF3E0;
+            --text-color: #4A403A;
+            --accent-color: #8C6A5D;
+            --button-bg: #6B4F45;
+            --button-hover: #4A352F;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Noto Serif Bengali', serif;
+            background-color: var(--primary-bg);
+            color: var(--text-color);
+            overflow-x: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .section {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 90%;
+            max-width: 600px;
+            padding: 40px 20px;
+            text-align: center;
+            opacity: 0;
+            transition: opacity 0.8s ease-in-out, transform 0.8s ease-in-out;
+            transform: translateY(20px);
+        }
+
+        .section.active {
+            display: flex;
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            color: var(--accent-color);
+        }
+
+        p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            text-align: justify;
+            text-align-last: center;
+        }
+
+        .letter-content {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            text-align: left;
+            text-align-last: left;
+            font-size: 1.05rem;
+            border-top: 4px solid var(--accent-color);
+        }
+
+        .btn {
+            background-color: var(--button-bg);
+            color: #fff;
+            border: none;
+            padding: 12px 30px;
+            font-size: 1.1rem;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: background 0.3s;
+            font-family: 'Noto Serif Bengali', serif;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background-color: var(--button-hover);
+        }
+
+        /* Memories Grid */
+        .memories-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-bottom: 25px;
+            width: 100%;
+        }
+
+        .memory-card {
+            width: 100%;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .memory-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Form */
+        textarea {
+            width: 100%;
+            height: 150px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-family: 'Noto Serif Bengali', serif;
+            font-size: 1rem;
+            margin-bottom: 15px;
+            resize: none;
+            box-sizing: border-box;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 5px rgba(140, 106, 93, 0.3);
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Step 1: Wish Section -->
+    <div id="step1" class="section active">
+        <h1>শুভ ২ মাস, সোনাই 🌸</h1>
+        <p>আমাদের গল্পের আরও একটা মাস পার হলো। কিছু মুহূর্ত, কিছু স্মৃতি আর অনেকগুলো না বলা কথা জমা হয়ে আছে।</p>
+        <button class="btn" onclick="nextSection('step1', 'step2')">স্মৃতিগুলো দেখো</button>
+    </div>
+
+    <!-- Step 2: Memories Section -->
+    <div id="step2" class="section">
+        <h1>আমাদের কিছু মুহূর্ত ✨</h1>
+        <p>কিছু অপেক্ষা আর কিছু সুন্দর মুহূর্ত যা শুধু আমাদের...</p>
+        <div class="memories-grid">
+            <div class="memory-card"><img src="https://i.postimg.cc/wMX6gsnZ/IMG-20260607-WA0003.jpg" alt="Memory 1"></div>
+            <div class="memory-card"><img src="https://i.postimg.cc/WzG2TJxx/IMG-20260607-WA0005.jpg" alt="Memory 2"></div>
+            <div class="memory-card"><img src="https://i.postimg.cc/Rh7M4n2j/IMG-20260610-WA0001.jpg" alt="Memory 3"></div>
+            <div class="memory-card"><img src="https://i.postimg.cc/hvLSc7Nk/IMG-20260610-WA0003.jpg" alt="Memory 4"></div>
+        </div>
+        <button class="btn" onclick="nextSection('step2', 'step3')">চিঠিটি পড়ো</button>
+    </div>
+
+    <!-- Step 3: The Letter Section -->
+    <div id="step3" class="section">
+        <div class="letter-content">
+            <p><strong>আমার প্রিয় সোনাই,</strong></p>
+            <p>কতদিন ধরে প্রাণভরে এই ডাক টা দিতে পারছি না😞।দেখতে দেখতে আমাদের সম্পর্কের দুটো মাস পার হয়ে গেল।মনে হয় এই তো সেদিন আমাদের গল্পটার শুরু হলো, অথচ এর মধ্যেই তুমি আমার জীবনের কতটা জুড়ে আছো, তা হয়তো আমি বলে বোঝাতে পারব না। জানো তো, যাকে খুব বেশি ভালোবাসা যায়, তাকে হারিয়ে ফেলার ভয়টাও সবসময় বুকের ভেতর জেঁকে বসে থাকে।</p>
+            <p>তোমাকে আমি প্রতিটা মুহূর্তে মিস করি। হ্যা তুমি তোমার প্রিপারেশন নিচ্ছো। সারাদিন ব্যস্ত থাকছো। তারপরও যতটুকু পারছো সময় দিচ্ছ। আমি যখন তোমার জীবনে আসি তখন তুমি একা ছিলে, এমন একজন মানুষকে আমি পেয়েছিলাম যে সারাদিন শুধু ঘরে শুয়ে থাকতো আর নানান চিন্তা মাথায় নিয়ে ঘুরতো। তবে এখন তুমি নিজেকে পরিবর্তন করার চেষ্টায় আছো। যেটা দেখে আমি খুবই খুশি  ।</p>
+            <p>আমি জানি তুমি এখনো আমার উপর আপসেট। ভুলত্রুটি যাই করি, যদি পারো ক্ষমা করে দিও 🙏🏻</p>
+            <p>সব মান-অভিমান শেষে... আমার ভাগে কেবল আমার সোনাই থাকুক। আর কিচ্ছু চাই না!</p>
+            <p><strong>শুভ দুই মাস, আমার সোনাই! 🌸❤️‍🩹</strong></p>
+        </div>
+        <button class="btn" onclick="nextSection('step3', 'step4')">নেক্সট</button>
+    </div>
+
+    <!-- Step 4: Comment / Reply Section -->
+    <div id="step4" class="section">
+        <h1>তোমার কিছু বলার আছে? 💌</h1>
+        <p>রিপ্লাই টা এখানে লিখো</p>
+        
+        <!-- FORMSPREE INTEGRATION (Replace YOUR_FORM_ID with the actual code) -->
+        <form action="https://formspree.io/f/mdaradyg" method="POST" style="width: 100%;">
+            <textarea name="message" placeholder="তোমার মনের কথাগুলো এখানে লেখো..." required></textarea>
+            <button type="submit" class="btn">পাঠিয়ে দাও</button>
+        </form>
+    </div>
+
+    <script>
+        function nextSection(currentId, nextId) {
+            const currentSection = document.getElementById(currentId);
+            const nextSection = document.getElementById(nextId);
+
+            currentSection.style.opacity = '0';
+            currentSection.style.transform = 'translateY(-20px)';
+
+            setTimeout(() => {
+                currentSection.classList.remove('active');
+                nextSection.classList.add('active');
+                
+                // Allow display flex to apply before changing opacity for smooth transition
+                setTimeout(() => {
+                    nextSection.style.opacity = '1';
+                    nextSection.style.transform = 'translateY(0)';
+                }, 50);
+            }, 500); // Wait for the fade-out transition
+        }
+    </script>
+</body>
+</html>
